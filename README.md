@@ -1,2 +1,1 @@
-### Screenshots
-![screenshot](./screenshots/2026-02-02_21-24-23.png)
+Dot files mainly used on my Arch PC but also various services used across various computers and operating systems.

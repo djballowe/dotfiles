@@ -29,6 +29,12 @@ alias docker_pull="sudo docker compose --env-file "$DOCKER_SECRETS_PATH" pull"
 alias docker_restart="docker_down && docker_up"
 alias docker_update="docker_down && docker_pull && docker_up"
 
+# Sunshine
+alias sunshine_restart="systemctl --user restart sunshine"
+alias sunshine_status="systemctl --user status sunshine"
+alias sunshine_start="systemctl --user start sunshine"
+alias sunshine_stop="systemctl --user stop sunshine"
+
 # theme 
 ZSH_THEME="powerlevel10k/powerlevel10k"
 

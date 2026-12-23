@@ -1,3 +1,9 @@
 script-vars
 .zshenv
 .claude
+config.local
+config.local.*
+.env
+.env.local
+*.pem
+*.key

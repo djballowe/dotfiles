@@ -1,5 +1,5 @@
 fastfetch
-echo "\033[0;36mWelcome back David"
+echo "\033[0;36mWelcome back ${(C)USER}"
 
 if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"

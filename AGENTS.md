@@ -45,3 +45,12 @@ The repo is organized by application, one directory per tool:
 - Do not automatically restart the user's live desktop, bars, or shell. Report the relevant reload command instead.
 - Hardware- and service-dependent checks may require SSH hosts, Mullvad, Solaar, mounted drives, displays, or optical media.
 - Preserve unrelated worktree changes.
+
+## Public repository checklist
+
+Before committing or pushing, and before opening or updating a PR:
+
+- Review the staged diff, branch commits, untracked files intended for publication, and PR text. Check examples, logs, screenshots (including bars and terminals), and commit metadata for personal details.
+- Keep credentials, keys, fingerprints, usernames, hostnames, network addresses and private paths out of new changes. Use placeholders or home-relative paths. Keep actual settings in ignored files such as `config.local`. Confirm with `git check-ignore` and `git ls-files`; ignore rules do not protect already tracked files.
+- Run a redacted secret scan when available. Review the relevant history as well as the final tree. Never include secret values in diagnostic output or PR descriptions.
+- If a credential was exposed, stop publication and notify the owner to revoke or rotate it. Removing it in a later commit cannot erase existing copies. Coordinate any shared history rewrite with the owner.
